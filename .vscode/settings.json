@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "c:/Users/caban/Dev-projects/HENRY-AI-2026/M3/multi-agent-routing-system/.venv/Scripts/python.exe",
+    "python.pythonPath": "c:/Users/caban/Dev-projects/HENRY-AI-2026/M3/multi-agent-routing-system/.venv/Scripts/python.exe",
+    "python.analysis.extraPaths": [
+        "c:/Users/caban/Dev-projects/HENRY-AI-2026/M3/multi-agent-routing-system/.venv/Lib/site-packages"
+    ]
+}
