@@ -1,0 +1,33 @@
+TITLE: Proceso de Aprobación de Presupuesto
+DEPARTMENT: FINANCE
+FILENAME: fin_budget_approval_process.txt
+CONTENT:
+Cada departamento opera bajo un presupuesto anual asignado. Esta guía explica cómo gestionar y solicitar fondos adicionales si surgen necesidades imprevistas durante el año.
+
+1. Planificación Anual (Octubre - Noviembre)
+Durante el cuarto trimestre, cada Director de Departamento debe presentar su propuesta de presupuesto para el año siguiente. Esta debe incluir:
+
+Costes de personal (Headcount).
+
+Software y herramientas (SaaS stack).
+
+Presupuesto para marketing y eventos.
+
+Gastos operativos y de viaje.
+
+2. Seguimiento Mensual
+Los directores reciben un informe de "Presupuesto vs. Gasto Real" en la segunda semana de cada mes. Es responsabilidad del director justificar desviaciones superiores al 10%. Los fondos no utilizados en un trimestre no se acumulan automáticamente para el siguiente sin aprobación de Finanzas.
+
+3. Solicitudes de Presupuesto Extraordinario
+Si surge una oportunidad de negocio o necesidad técnica imprevista:
+
+El responsable debe completar el formulario "Budget Request Extra".
+
+Se debe realizar un análisis de Retorno de Inversión (ROI) o justificación de criticidad.
+
+Para importes menores a 5.000€, el CFO puede aprobarlo directamente.
+
+Para importes superiores, debe presentarse en el Comité de Dirección semanal.
+
+4. Congelación de Gastos (Budget Freeze)
+En situaciones de incertidumbre de mercado o si no se están cumpliendo los objetivos de ingresos, la dirección puede declarar un "Budget Freeze". Durante este periodo, se suspenden todos los gastos no esenciales y las nuevas contrataciones, requiriendo aprobación individual del CEO para cualquier desembolso.

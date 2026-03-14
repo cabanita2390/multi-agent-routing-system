@@ -1,0 +1,29 @@
+TITLE: Política de Reembolso de Gastos
+DEPARTMENT: FINANCE
+FILENAME: fin_expense_reimbursement.txt
+CONTENT:
+Esta política establece las directrices para el reembolso de gastos realizados por los empleados en nombre de la empresa. El objetivo es asegurar que los gastos sean razonables, justificados y alineados con los objetivos de negocio.
+
+1. Reglas Generales de Gasto
+Solo se reembolsarán gastos que sean necesarios para el desempeño de las funciones laborales. Todo gasto debe estar respaldado por una factura legal o ticket detallado. Los recibos de tarjetas de crédito (el comprobante del datáfono) no son válidos por sí solos sin la factura del establecimiento.
+
+2. Categorías Comunes y Límites
+Comidas de Negocios: Máximo 40€ por persona. Se debe especificar el nombre de los asistentes y el propósito de la reunión en el reporte.
+
+Suministros de Oficina: Hasta 50€ al mes para artículos fungibles (tinta, papel, cables) sin aprobación previa. Gastos superiores requieren visto bueno del mánager.
+
+Suscripciones de Software: No deben pagarse con fondos personales. Deben canalizarse a través del equipo de IT para facturación centralizada.
+
+3. Proceso de Envío
+Utilizamos la plataforma Expensify para la gestión de reembolsos.
+
+Escanea el recibo con la App de Expensify inmediatamente después de realizar el gasto.
+
+Asegúrate de que la fecha, el nombre del comercio y el importe sean legibles.
+
+Agrupa tus gastos en un "Informe Mensual".
+
+Envía el informe antes del día 25 de cada mes.
+
+4. Plazos de Pago
+Una vez que el mánager aprueba el informe, el departamento de Finanzas realiza una revisión técnica. Los reembolsos aprobados se pagan en la siguiente ventana de nómina (final de mes). Los informes enviados después del día 25 se procesarán en el ciclo del mes siguiente.

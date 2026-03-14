@@ -1,0 +1,31 @@
+TITLE: Configuración de Autenticación de Múltiples Factores (MFA)
+DEPARTMENT: IT
+FILENAME: it_mfa_setup_guide.txt
+CONTENT:
+La Autenticación de Múltiples Factores (MFA) es obligatoria para acceder a cualquier recurso de la compañía. Añade una capa de seguridad vital: algo que sabes (tu contraseña) y algo que tienes (tu teléfono).
+
+1. Aplicación Oficial: Okta Verify
+Nuestra herramienta estándar es Okta Verify. Es obligatoria para todos los empleados.
+
+Descarga "Okta Verify" desde la App Store o Google Play Store.
+
+En tu ordenador, inicia sesión en el portal de Okta por primera vez.
+
+Se te presentará un código QR.
+
+Abre la app en tu móvil, selecciona "Añadir cuenta" y escanea el código.
+
+2. Métodos de Respaldo
+Es altamente recomendable configurar al menos un método secundario por si pierdes el acceso a tu teléfono principal:
+
+Google Authenticator: Como alternativa de códigos numéricos.
+
+Llave de Seguridad Física (YubiKey): IT puede proporcionarte una si viajas con frecuencia a zonas con poca cobertura móvil.
+
+Códigos de recuperación: Descarga y guarda en un lugar seguro (fuera del portátil de la empresa) los códigos de un solo uso que genera el sistema al configurar la cuenta.
+
+3. Uso Diario
+Cuando intentes acceder a una aplicación corporativa, recibirás una "notificación push" en tu móvil. Simplemente pulsa "Sí, soy yo". Si recibes una notificación y no estás intentando iniciar sesión, pulsa "No, no soy yo" y cambia tu contraseña inmediatamente, ya que tus credenciales podrían estar comprometidas.
+
+4. Cambio de Dispositivo Móvil
+Si vas a cambiar de teléfono, no borres el antiguo todavía. Debes entrar en la configuración de seguridad de tu perfil de Okta, eliminar el dispositivo viejo y registrar el nuevo. Si ya no tienes acceso al teléfono anterior, contacta con Soporte Técnico para restablecer tu perfil de MFA tras una verificación de identidad por videollamada.

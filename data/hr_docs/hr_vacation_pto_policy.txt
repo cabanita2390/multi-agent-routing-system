@@ -1,0 +1,40 @@
+TITLE: Política de Vacaciones y Tiempo Libre Pagado (PTO)
+DEPARTMENT: HR
+FILENAME: hr_vacation_pto_policy.txt
+CONTENT:
+La gestión del tiempo de descanso es fundamental para mantener el bienestar y la productividad de nuestro equipo en la modalidad SaaS. Esta política describe los procedimientos para solicitar y disfrutar del Tiempo Libre Pagado (PTO), asegurando que los objetivos comerciales se cumplan sin comprometer el descanso del empleado.
+
+1. Acumulación de Días de Vacaciones
+Cada empleado a tiempo completo acumula días de vacaciones de forma mensual, basándose en su antigüedad en la empresa. El ciclo de acumulación comienza el 1 de enero y termina el 31 de diciembre.
+
+De 0 a 2 años: 20 días laborales por año (1.66 días al mes).
+
+De 3 a 5 años: 23 días laborales por año (1.91 días al mes).
+
+Más de 5 años: 25 días laborales por año (2.08 días al mes).
+
+2. Días de Asuntos Propios
+Adicionalmente a las vacaciones, la empresa otorga 3 días de "asuntos propios" no acumulables. Estos días están destinados a trámites legales, mudanzas o emergencias personales que no requieren un justificante médico. No es necesario dar una explicación detallada para su uso, pero deben notificarse con al menos 48 horas de antelación al mánager directo.
+
+3. Procedimiento de Solicitud
+Todas las solicitudes deben tramitarse a través del portal interno de HR ("PeopleHub").
+
+El empleado selecciona los días en el calendario del portal.
+
+El sistema verifica automáticamente si hay saldo disponible.
+
+El mánager directo recibe una notificación para aprobar o denegar la solicitud en un plazo máximo de 72 horas.
+
+Una vez aprobada, el empleado debe configurar su mensaje de "Fuera de la oficina" en Slack y Gmail, indicando quién es su contacto de respaldo.
+
+4. Períodos de Bloqueo (Blackout Dates)
+Como empresa SaaS, tenemos picos de actividad crítica donde las vacaciones están restringidas salvo emergencias:
+
+Cierre de trimestre fiscal: La última semana de cada trimestre.
+
+Lanzamientos de Producto (Major Releases): Fechas anunciadas por el equipo de Producto con 3 meses de antelación.
+
+Conferencia Anual de Usuarios: Habitualmente la segunda semana de octubre.
+
+5. Política de Arrastre (Carry-over)
+Se permite el traslado de hasta 5 días de vacaciones al año siguiente. Estos días deben consumirse antes del 31 de marzo del nuevo año; de lo contrario, se perderán automáticamente. No existe compensación económica por vacaciones no disfrutadas, excepto en casos de finalización de contrato laboral.

@@ -1,0 +1,25 @@
+TITLE: Política de Trabajo Remoto
+DEPARTMENT: HR
+FILENAME: hr_remote_work_policy.txt
+CONTENT:
+Como empresa nativa digital, apoyamos la flexibilidad laboral. Sin embargo, para mantener nuestra cohesión cultural, operamos bajo un modelo "Remote-First con propósito", donde la oficina es un centro de colaboración y no solo un lugar de fichaje.
+
+1. Modalidades de Trabajo
+Remoto Total: Empleados que residen a más de 100 km de una oficina corporativa. Requiere aprobación del VP del departamento.
+
+Híbrido: Es el estándar para la mayoría. Se sugiere asistir a la oficina 2 días por semana (martes y jueves suelen ser los días de equipo).
+
+Presencial: Empleados que prefieren trabajar diariamente desde la oficina por elección personal o necesidades de hardware específico.
+
+2. Horario Principal (Core Hours)
+Para facilitar la colaboración en diferentes zonas horarias, establecemos una ventana de "Core Hours" de 10:00 AM a 3:00 PM (hora de la sede central). Durante este tiempo, se espera que los empleados estén disponibles para reuniones sincrónicas y comunicación inmediata en Slack.
+
+3. Ergonomía y Gastos de Oficina en Casa
+La empresa ofrece un estipendio único de 400€ al incorporarse para la compra de mobiliario de oficina (mesa, silla, iluminación). El empleado es responsable de contar con una conexión a internet estable (mínimo 50 Mbps). No se reembolsarán facturas de internet individuales, ya que este gasto está contemplado en el paquete salarial global.
+
+4. Seguridad y Confidencialidad en Remoto
+Está estrictamente prohibido trabajar en redes Wi-Fi públicas sin el uso de la VPN corporativa.
+
+Las pantallas no deben estar a la vista de terceros en espacios públicos (cafeterías, aeropuertos).
+
+El equipo proporcionado es para uso exclusivo del empleado; no debe compartirse con familiares o amigos.

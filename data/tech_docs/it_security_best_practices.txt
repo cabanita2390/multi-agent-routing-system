@@ -1,0 +1,28 @@
+TITLE: Mejores Prácticas de Seguridad para Empleados
+DEPARTMENT: IT
+FILENAME: it_security_best_practices.txt
+CONTENT:
+La seguridad no es solo responsabilidad del equipo de IT; es una cultura que todos debemos compartir para proteger los datos de nuestros clientes y nuestra propiedad intelectual.
+
+1. Identificación de Phishing
+El 90% de los ataques comienzan con un correo electrónico. Sospecha siempre de mensajes que:
+
+Tengan un tono de urgencia excesiva ("Tu cuenta será borrada en 1 hora").
+
+Pidan que introduzcas tu contraseña en una página externa.
+
+Vengan de direcciones de correo similares a las oficiales pero con errores sutiles (ej. @saas-company.co en lugar de @saascompany.com).
+Si dudas, no hagas clic. Usa el botón "Reportar Phishing" en Gmail.
+
+2. Seguridad Física
+Pantalla bloqueada: Bloquea siempre tu equipo al levantarte de tu sitio (Cmd+Ctrl+Q en Mac).
+
+Dispositivos USB: No conectes memorias USB encontradas o regaladas en conferencias; son un vector común de malware.
+
+Privacidad en viajes: Usa filtros de privacidad en la pantalla si trabajas en trenes o aviones.
+
+3. Manejo de Datos de Clientes
+Nunca descargues bases de datos de clientes a tu disco duro local. Utiliza siempre las herramientas de visualización internas (Looker, Tableau) o entornos de nube seguros. Si debes compartir un archivo con datos sensibles externamente, usa enlaces de Google Drive con contraseña y fecha de expiración, nunca lo envíes como adjunto directo.
+
+4. Comunicación Segura
+Para discutir temas confidenciales de la empresa (como hojas de ruta de producto no anunciadas o datos financieros), usa exclusivamente canales privados de Slack o el correo corporativo. Evita grupos de WhatsApp o Telegram para temas de trabajo críticos.

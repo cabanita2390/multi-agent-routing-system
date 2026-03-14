@@ -1,0 +1,31 @@
+TITLE: Código de Conducta y Comportamiento en el Lugar de Trabajo
+DEPARTMENT: HR
+FILENAME: hr_code_of_conduct.txt
+CONTENT:
+Este Código de Conducta establece los estándares de comportamiento ético y profesional que se esperan de cada miembro de nuestra organización. Su objetivo es garantizar un entorno inclusivo, respetuoso y seguro.
+
+1. Respeto y No Discriminación
+Mantenemos una política de tolerancia cero ante cualquier forma de acoso o discriminación basada en raza, género, religión, orientación sexual, discapacidad o edad. Esto se aplica tanto en interacciones físicas como en canales digitales (Slack, comentarios en código de GitHub, correos electrónicos).
+
+2. Comunicación Profesional
+Se espera que las comunicaciones sean constructivas. El desacuerdo técnico es bienvenido, pero debe expresarse con respeto. El sarcasmo agresivo, la interrupción constante en reuniones y el lenguaje ofensivo se consideran violaciones de este código.
+
+3. Conflictos de Interés
+Los empleados deben evitar situaciones donde sus intereses personales interfieran con los de la empresa. Ejemplos incluyen:
+
+Tener un segundo empleo en una empresa competidora de SaaS.
+
+Contratar a familiares como proveedores externos sin declarar el parentesco.
+
+Aceptar regalos de proveedores que superen los 50€ de valor.
+
+4. Uso de Canales Sociales
+Aunque valoramos la libertad de expresión, los empleados deben recordar que cuando se identifican como trabajadores de la empresa en redes sociales (LinkedIn, X), sus comentarios pueden impactar la reputación de la marca. Se prohíbe compartir datos internos confidenciales o capturas de pantalla de herramientas internas.
+
+5. Procedimiento de Denuncia
+Si alguien presencia o es víctima de un comportamiento inadecuado, puede:
+
+Hablar directamente con HR.
+
+Usar el canal anónimo "SpeakUp" disponible en la intranet.
+Todas las denuncias serán investigadas en un plazo de 10 días laborables, garantizando la confidencialidad y la protección contra represalias.

@@ -1,0 +1,31 @@
+TITLE: Gestión de Acceso a Herramientas Internas
+DEPARTMENT: IT
+FILENAME: it_internal_tools_access.txt
+CONTENT:
+El acceso a nuestras herramientas se basa en el principio de "mínimo privilegio": cada empleado solo tiene acceso a lo estrictamente necesario para realizar su función.
+
+1. Niveles de Acceso por Departamento
+Soporte (CS): Acceso a Zendesk, Admin Panel (Lectura) y Stripe (Consultas).
+
+Ingeniería: Acceso a AWS/GCP, GitHub, Datadog y entornos de Staging.
+
+Ventas: Acceso a Salesforce, LinkedIn Sales Navigator y Gong.
+
+Marketing: Acceso a HubSpot, Google Analytics y Canva.
+
+2. Solicitud de Accesos Adicionales
+Si necesitas acceso a una herramienta que no tienes asignada:
+
+Localiza la herramienta en el portal de Okta (si aparece pero está grisácea, haz clic en "Request Access").
+
+Especifica el nivel de permiso (ej. Read-only vs Admin).
+
+Tu mánager recibirá una solicitud de aprobación.
+
+Para herramientas críticas (como Producción de AWS), se requiere una segunda aprobación del equipo de Seguridad.
+
+3. Revisiones de Acceso Trimestrales
+Cada trimestre, realizamos una auditoría automática. Los mánagers deben confirmar que sus subordinados aún requieren los accesos de alto nivel que poseen. Si un empleado cambia de departamento, sus accesos antiguos se revocan automáticamente en un plazo de 24 horas y se le asignan los nuevos según su nuevo rol.
+
+4. Acceso de Emergencia (Break-glass)
+En situaciones críticas de caída del sistema donde un ingeniero necesite privilegios de administrador que normalmente no posee, se activa el protocolo "Break-glass" a través de PagerDuty. Este acceso es temporal (máximo 4 horas) y genera un log de auditoría detallado que debe ser justificado posteriormente en el reporte del incidente.

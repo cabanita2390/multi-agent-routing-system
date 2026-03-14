@@ -1,0 +1,33 @@
+TITLE: Proceso de Onboarding para Nuevos Empleados
+DEPARTMENT: HR
+FILENAME: hr_employee_onboarding_process.txt
+CONTENT:
+La primera impresión es crucial. El proceso de Onboarding dura 90 días y está diseñado para integrar al nuevo empleado técnica, social y culturalmente en la organización.
+
+1. Semana 1: Inmersión Cultural y Técnica
+Día 1: Bienvenida por HR, entrega de hardware por IT y configuración de accesos básicos. Almuerzo de bienvenida con el equipo.
+
+Día 2-3: Sesiones de "Visión de Empresa" con los fundadores y formación sobre el producto principal.
+
+Día 4-5: Configuración del entorno de desarrollo o herramientas específicas del rol. Reunión con el "Onboarding Buddy" (un compañero veterano asignado para guiar al recién llegado).
+
+2. El Programa "Buddy"
+Cada nuevo empleado tiene un Buddy de un departamento diferente. El objetivo es proporcionar un espacio seguro para hacer preguntas "tontas" sobre la cultura de la oficina, dónde encontrar cosas o cómo funcionan los procesos informales, sin la presión de preguntarle a su jefe.
+
+3. Hitos de los 30, 60 y 90 Días
+30 días: El empleado debe haber completado todos los cursos obligatorios de seguridad y cumplimiento. Primera reunión de feedback con el mánager.
+
+60 días: El empleado debe haber completado su primer proyecto pequeño o tarea real. Identificación de áreas de formación necesarias.
+
+90 días: Revisión final del periodo de prueba. El empleado presenta una "Mirada Fresca": un breve informe o presentación con sugerencias de mejora observadas durante sus primeros meses.
+
+4. Documentación Necesaria
+Durante la primera semana, el empleado debe cargar en el portal de HR:
+
+Documento de identidad / Pasaporte.
+
+Número de Seguridad Social y datos bancarios.
+
+Título académico (si es requerido para el rol).
+
+Firmas de acuerdos de confidencialidad (NDA) y propiedad intelectual.

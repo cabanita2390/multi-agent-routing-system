@@ -1,0 +1,36 @@
+TITLE: Aprovisionamiento de Laptops y Configuración de Dispositivos
+DEPARTMENT: IT
+FILENAME: it_laptop_provisioning_setup.txt
+CONTENT:
+Cada empleado recibe un equipo de alto rendimiento configurado para maximizar la productividad y garantizar la seguridad de los datos desde el primer día.
+
+1. Hardware Estándar
+Ingeniería / Producto: MacBook Pro 14" o 16" (Chip M3 Pro), 32GB RAM.
+
+Ventas / HR / Finanzas: MacBook Air 13" o Dell Latitude Series, 16GB RAM.
+El ciclo de renovación de hardware es de cada 3 años.
+
+2. Proceso de Entrega
+Nuevas incorporaciones: El equipo se envía al domicilio del empleado 3 días antes de su fecha de inicio.
+
+Configuración inicial (Zero-Touch): Al encender el equipo por primera vez, verás una pantalla de "Gestión Remota". Conéctate a Wi-Fi y el equipo descargará automáticamente los perfiles de seguridad y aplicaciones básicas a través de Jamf (Mac) o Intune (Windows).
+
+3. Software Preinstalado
+Todos los equipos vienen con el "Core Stack" de aplicaciones:
+
+Suite de Google (Drive, Chrome).
+
+Slack.
+
+Zoom.
+
+CrowdStrike (Antivirus Next-Gen).
+
+Zscaler (Seguridad de red).
+
+4. Responsabilidades del Empleado
+Cifrado de Disco: El cifrado de FileVault (Mac) o BitLocker (Windows) debe permanecer activo siempre.
+
+Actualizaciones de OS: Es obligatorio instalar las actualizaciones críticas de seguridad en un plazo máximo de 48 horas tras la notificación del sistema.
+
+Daño o Pérdida: En caso de robo, debe presentarse una denuncia policial en menos de 24 horas y notificar a IT para proceder al borrado remoto de los datos.

@@ -1,0 +1,27 @@
+TITLE: Revisión Salarial y Ajustes de Compensación
+DEPARTMENT: HR
+FILENAME: hr_salary_review_policy.txt
+CONTENT:
+Nuestra filosofía de compensación busca ser competitiva en el mercado tecnológico y equitativa internamente. Las revisiones salariales no son automáticas por antigüedad, sino que se basan en el rendimiento y la evolución del mercado.
+
+1. Frecuencia de las Revisiones
+Las revisiones salariales formales ocurren una vez al año, coincidiendo con el cierre del ciclo fiscal en enero. Sin embargo, en casos excepcionales de promociones o cambios drásticos de responsabilidades, pueden ocurrir revisiones fuera de ciclo.
+
+2. Criterios de Ajuste
+Se consideran tres factores principales:
+
+Benchmarking de Mercado: Analizamos informes salariales específicos para el sector SaaS (utilizando fuentes como Pave o Radford) para asegurar que estamos en el percentil 65-75 del mercado.
+
+Rendimiento Individual: Basado en las evaluaciones de desempeño del año anterior.
+
+Presupuesto Departamental: El crecimiento salarial global debe estar alineado con los objetivos financieros de la empresa.
+
+3. Tipos de Ajustes
+Ajuste por Coste de Vida (COLA): Aplicado en economías con alta inflación para mantener el poder adquisitivo (no garantizado anualmente).
+
+Aumento por Mérito: Basado puramente en el desempeño excepcional.
+
+Ajuste por Promoción: Asociado a un cambio de nivel (ej. de Junior a Mid-level). Suele conllevar un incremento de entre el 10% y el 20%.
+
+4. Comunicación de Resultados
+Los mánagers comunicarán los nuevos salarios durante la primera quincena de febrero. Los cambios se verán reflejados retroactivamente en la nómina de enero. El empleado recibirá una carta de compensación digital detallando su salario base, bonos variables y equity (si aplica).

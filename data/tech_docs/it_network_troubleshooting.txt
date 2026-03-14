@@ -1,0 +1,35 @@
+TITLE: Solución de Problemas Comunes de Red
+DEPARTMENT: IT
+FILENAME: it_network_troubleshooting.txt
+CONTENT:
+Una conexión estable es vital para el trabajo en la nube. Si experimentas problemas de conectividad, sigue estos pasos antes de escalar el problema al equipo de soporte.
+
+1. Diagnóstico Básico
+Prueba de Velocidad: Realiza un test en fast.com o speedtest.net. Si la velocidad de descarga es inferior a 10 Mbps, es probable que tu red doméstica esté saturada.
+
+Latencia (Ping): Abre una terminal y escribe ping google.com. Si ves tiempos de respuesta superiores a 200ms o "Request timeout", hay un problema de estabilidad en tu ISP (Proveedor de Internet).
+
+2. Problemas con Wi-Fi en la Oficina
+Si estás en la oficina y no puedes navegar:
+
+Asegúrate de estar conectado a la red CORP-SECURE y no a GUEST-OPEN.
+
+Olvida la red en los ajustes de tu dispositivo y vuelve a conectarte para forzar la re-autenticación.
+
+Verifica que no tengas una dirección IP estática configurada manualmente; debe estar en modo DHCP.
+
+3. Conflictos de DNS
+Si puedes usar Slack pero no puedes cargar páginas web en el navegador, podrías tener un problema de DNS:
+
+Intenta limpiar la caché de DNS. En Mac: sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder.
+
+Verifica que no tengas configurados DNS públicos (como 8.8.8.8) que puedan entrar en conflicto con la resolución de nombres interna de la VPN.
+
+4. Cuándo contactar a IT
+Abre un ticket en nuestro portal de soporte si:
+
+El Wi-Fi de la oficina no te reconoce las credenciales.
+
+Sospechas que hay un fallo en la tarjeta de red física de tu portátil.
+
+Tu conexión cae sistemáticamente cada vez que abres aplicaciones específicas de la empresa.

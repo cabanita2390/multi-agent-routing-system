@@ -1,0 +1,29 @@
+TITLE: Proceso de Pago a Proveedores (Vendors)
+DEPARTMENT: FINANCE
+FILENAME: fin_vendor_payment_process.txt
+CONTENT:
+Un proceso de pago ordenado garantiza que nuestros servicios críticos (nube, APIs, seguridad) nunca se interrumpan por falta de pago.
+
+1. Alta de Nuevos Proveedores (Onboarding)
+Antes de realizar cualquier pago, el nuevo proveedor debe ser dado de alta en nuestro sistema ERP. El empleado responsable de la contratación debe solicitar al proveedor:
+
+Formulario W-8 o W-9 (para proveedores en EE. UU.) o certificado de titularidad bancaria.
+
+Contacto de facturación.
+
+Términos y condiciones de pago.
+
+2. Verificación de Seguridad
+Para prevenir el fraude en los pagos (Business Email Compromise), Finanzas realizará una llamada de verificación obligatoria a cualquier proveedor que solicite un cambio en sus datos bancarios habituales. No se realizarán pagos a cuentas nuevas basándose únicamente en una solicitud por correo electrónico.
+
+3. Pagos Urgentes
+Los pagos fuera del ciclo semanal de los jueves se consideran "Pagos Manuales Urgentes" y conllevan una carga administrativa adicional. Solo se autorizarán en casos de:
+
+Riesgo inminente de corte de servicio de infraestructura crítica (ej. AWS).
+
+Obligaciones legales con plazos perentorios.
+
+Errores administrativos internos demostrables.
+
+4. Consultas de Estado de Pago
+Los proveedores que deseen conocer el estado de una factura deben dirigirse al portal del proveedor (si está disponible) o contactar con el empleado que contrató el servicio. Finanzas no atiende consultas directas de proveedores externos para mantener la eficiencia del departamento.

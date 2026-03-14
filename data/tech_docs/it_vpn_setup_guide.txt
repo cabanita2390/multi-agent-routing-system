@@ -1,0 +1,39 @@
+TITLE: Guía de Configuración de Acceso VPN
+DEPARTMENT: IT
+FILENAME: it_vpn_setup_guide.txt
+CONTENT:
+La Red Privada Virtual (VPN) es el componente esencial para garantizar que las conexiones a nuestros servidores internos y herramientas de administración se realicen de forma cifrada y segura. Todos los empleados que trabajen fuera de la oficina corporativa deben utilizarla obligatoriamente.
+
+1. Software Requerido
+Utilizamos GlobalProtect como nuestro cliente de VPN oficial. Este software viene preinstalado en todos los portátiles corporativos. Si no lo encuentras en tu barra de aplicaciones, búscalo en el "Self Service" (Mac) o "Software Center" (Windows).
+
+2. Pasos de Configuración
+Abre la aplicación GlobalProtect.
+
+En el campo de "Portal", introduce la dirección: vpn.saascompany.com.
+
+Haz clic en "Conectar".
+
+Se abrirá una ventana de Single Sign-On (SSO). Introduce tus credenciales corporativas (email de la empresa).
+
+Acepta la notificación de Multi-Factor Authentication (MFA) en tu dispositivo móvil.
+
+Una vez que el icono de la barra de tareas cambie a un globo terráqueo con un escudo, estarás conectado.
+
+3. Cuándo usar la VPN
+No es necesario estar conectado a la VPN para herramientas basadas en la nube pública como Slack, Gmail o Jira. Sin embargo, es obligatorio para:
+
+Acceder a entornos de Staging o Producción.
+
+Entrar en la base de datos de clientes para soporte técnico.
+
+Consultar el portal de Finanzas interno.
+
+Cualquier conexión realizada desde una red Wi-Fi pública (aeropuertos, hoteles).
+
+4. Resolución de Problemas Comunes
+Error "Portal not reachable": Verifica que tienes conexión a internet general. Reinicia tu router doméstico.
+
+Error de Certificado: Asegúrate de que la fecha y hora de tu ordenador están sincronizadas automáticamente con internet.
+
+Latencia alta: Si experimentas lentitud extrema, desconecta la VPN y vuelve a conectarte para que el sistema te asigne un gateway geográficamente más cercano.

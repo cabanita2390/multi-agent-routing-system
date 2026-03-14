@@ -1,0 +1,17 @@
+TITLE: Solicitudes de Documentos Fiscales y Formularios
+DEPARTMENT: FINANCE
+FILENAME: fin_tax_document_requests.txt
+CONTENT:
+La empresa tiene la obligación de proporcionar a los empleados y proveedores la documentación necesaria para sus obligaciones tributarias personales y corporativas.
+
+1. Certificados de Retenciones (Empleados)
+Cada año, durante el mes de febrero, la empresa emitirá el Certificado de Retenciones del año anterior. Este documento es necesario para la declaración de la renta. Se cargará automáticamente en la sección "Mis Documentos" del portal de nóminas.
+
+2. Formularios de Residencia Fiscal
+Para empleados que trabajan de forma remota desde otros países (Nómadas Digitales contratados localmente) o para proveedores internacionales, Finanzas requiere el formulario de residencia fiscal actualizado cada año para evitar la doble imposición. Sin este documento, la empresa está obligada por ley a retener el porcentaje máximo establecido.
+
+3. Certificados de Exención de IVA
+Para proveedores intracomunitarios dentro de la UE, la empresa puede proporcionar nuestro número de IVA intracomunitario (VIES) para que las facturas se emitan sin IVA. Es responsabilidad del empleado que gestiona el proveedor asegurarse de que este dato se valide antes de la primera factura.
+
+4. Soporte para Auditorías
+Si un empleado es objeto de una auditoría fiscal personal y requiere documentación adicional sobre sus ingresos o beneficios en especie (como stock options), debe enviar una solicitud a tax-support@saascompany.com con al menos 15 días de antelación a su fecha límite.

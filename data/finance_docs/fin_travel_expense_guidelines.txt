@@ -1,0 +1,25 @@
+TITLE: Directrices de Gastos de Viaje
+DEPARTMENT: FINANCE
+FILENAME: fin_travel_expense_guidelines.txt
+CONTENT:
+Los viajes de negocios son necesarios para la expansión de nuestra empresa SaaS. Esta política busca el equilibrio entre la comodidad del empleado y la responsabilidad fiscal.
+
+1. Reservas de Vuelos y Trenes
+Vuelos: Todos los vuelos de menos de 6 horas deben reservarse en clase Económica. Para vuelos transatlánticos o de más de 6 horas, se permite "Premium Economy". La clase Business requiere aprobación del CEO.
+
+Antelación: Se recomienda reservar con al menos 14 días de antelación para obtener tarifas óptimas.
+
+Equipaje: Se reembolsa una maleta facturada si el viaje dura más de 3 días.
+
+2. Alojamiento
+La empresa tiene tarifas negociadas con ciertas cadenas hoteleras. Se debe utilizar nuestra plataforma de reservas corporativa (TravelPerk).
+
+Límites por noche: 150€ en ciudades estándar; 250€ en ciudades de alto coste (Londres, Nueva York, San Francisco, Zurich).
+
+Extras: No se reembolsan gastos de minibar, masajes o servicios de lavandería para estancias inferiores a 5 días.
+
+3. Transporte Local
+Se fomenta el uso de transporte público o servicios de coche compartido (Uber/Cabify) en su modalidad básica. El alquiler de coches solo se permite si es la opción más económica para visitar múltiples clientes en zonas mal comunicadas.
+
+4. Dietas (Per Diem)
+En lugar de reembolsar cada café individualmente, el empleado puede optar por una dieta fija diaria (Per Diem) según las tablas oficiales del gobierno del país de destino. Esto simplifica la gestión administrativa y da libertad al empleado. Si se elige el método de reembolso por gasto real, no se puede reclamar la dieta fija.

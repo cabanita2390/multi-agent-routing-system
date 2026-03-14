@@ -1,0 +1,31 @@
+TITLE: Directrices de Reporte Financiero Interno
+DEPARTMENT: FINANCE
+FILENAME: fin_reporting_guidelines.txt
+CONTENT:
+La transparencia financiera es uno de nuestros valores. Emitimos informes periódicos para que los líderes de equipo puedan tomar decisiones basadas en datos reales.
+
+1. El Reporte de Cierre Mensual
+Se publica el décimo día hábil de cada mes. Incluye:
+
+P&L (Pérdidas y Ganancias): Visión general de los ingresos frente a los gastos.
+
+Burn Rate: Cuánto dinero consume la empresa mensualmente (crítico para nuestra fase de crecimiento).
+
+Runway: Cuántos meses de operación quedan con el efectivo actual en banco.
+
+2. Métricas SaaS Clave (Reporting)
+Como empresa de software, nos centramos en métricas específicas que todos los mánagers deben comprender:
+
+ARR (Annual Recurring Revenue): El valor de las suscripciones anuales contratadas.
+
+CAC (Customer Acquisition Cost): Cuánto nos cuesta conseguir un nuevo cliente (Smarketing + Ventas).
+
+LTV (Lifetime Value): El valor total estimado que un cliente aporta durante toda su relación con nosotros.
+
+Churn Rate: Porcentaje de clientes o ingresos perdidos mensualmente.
+
+3. Confidencialidad de los Informes
+Los reportes financieros detallados son documentos de Uso Interno Altamente Confidencial. Está prohibido compartirlos con personas externas a la empresa (incluyendo potenciales inversores o socios) sin un acuerdo de confidencialidad específico y la aprobación del CFO.
+
+4. Acceso a Dashboard Financieros
+Los líderes de departamento tienen acceso de solo lectura a los dashboards de Looker donde pueden ver el gasto de su departamento en tiempo real. Si detectas alguna anomalía o un cargo que no reconoces, debes notificarlo al analista financiero asignado a tu unidad de negocio antes del cierre de trimestre.

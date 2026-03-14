@@ -1,0 +1,34 @@
+TITLE: Política de Instalación de Software
+DEPARTMENT: IT
+FILENAME: it_software_installation_policy.txt
+CONTENT:
+Para mantener la integridad de nuestros sistemas y cumplir con las auditorías de cumplimiento (SOC2), controlamos estrictamente qué software puede ejecutarse en los equipos corporativos.
+
+1. Software Permitido (Whitelist)
+Cualquier aplicación disponible en el catálogo de "Self Service" (Mac) o "Software Center" (Windows) está pre-aprobada y puede instalarse sin pedir permiso adicional. Esto incluye navegadores, herramientas de diseño (Figma), entornos de desarrollo (VS Code) y utilidades de sistema comunes.
+
+2. Software Restringido
+Se prohíbe terminantemente la instalación de:
+
+Software de minería de criptomonedas.
+
+Herramientas de P2P o torrents (ej. BitTorrent).
+
+Juegos y software de entretenimiento masivo.
+
+Versiones "crackeadas" o piratas de cualquier software profesional.
+
+3. Solicitud de Nuevas Herramientas
+Si necesitas un software que no está en el catálogo oficial:
+
+Abre un ticket de "Solicitud de Software".
+
+Proporciona el nombre de la herramienta, enlace oficial y una breve justificación de negocio.
+
+El equipo de Seguridad evaluará la aplicación (revisando términos de privacidad y posibles vulnerabilidades).
+
+El equipo de Compras verificará si ya tenemos licencias similares o si hay presupuesto.
+Este proceso suele tardar entre 5 y 10 días laborables.
+
+4. Auditorías de Software
+IT realiza escaneos periódicos remotos para inventariar el software instalado. Si se detecta software no autorizado o malicioso, se notificará al empleado para su eliminación inmediata. En casos graves, el equipo puede ser bloqueado remotamente.

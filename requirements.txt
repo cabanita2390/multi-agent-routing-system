@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+langchain-pinecone
+pinecone
+langfuse
+tiktoken
+python-dotenv
+pydantic

@@ -1,0 +1,46 @@
+TITLE: Proceso de Revisión de Desempeño
+DEPARTMENT: HR
+FILENAME: hr_performance_review_process.txt
+CONTENT:
+Nuestro sistema de gestión del desempeño se aleja de las revisiones anuales estáticas para centrarse en el crecimiento continuo y el feedback bidireccional. Utilizamos el marco de OKR (Objectives and Key Results) para alinear los esfuerzos individuales con la visión de la empresa.
+
+1. El Ciclo de Revisión
+Se divide en cuatro fases principales a lo largo del año:
+
+Q1 - Planificación (Enero): Definición de objetivos anuales y metas del primer trimestre.
+
+Q2 - Check-in de Mitad de Año (Junio): Revisión formal del progreso, ajuste de objetivos si el mercado o el producto han cambiado.
+
+Q3 - Revisión de Pares (Septiembre): Feedback 360º donde colegas de igual rango y subordinados evalúan competencias blandas y colaboración.
+
+Q4 - Evaluación Final (Diciembre): Análisis del cumplimiento de OKRs y discusión sobre el desarrollo de carrera para el año siguiente.
+
+2. Feedback 360 Grados
+Para garantizar la objetividad, cada empleado es evaluado por:
+
+Su mánager directo.
+
+Dos compañeros de equipo (seleccionados por el empleado).
+
+Un colaborador de otro departamento con el que haya trabajado frecuentemente.
+Las preguntas se centran en valores culturales (Colaboración, Innovación, Enfoque al Cliente) y habilidades técnicas específicas del rol.
+
+3. Calificaciones y Categorías
+Utilizamos una escala de 4 niveles:
+
+Excede Expectativas: Rendimiento excepcional que ha impactado significativamente en el negocio.
+
+Cumple Expectativas: Desempeño sólido y constante según lo acordado.
+
+Desarrollo Necesario: Se identifican brechas de rendimiento que requieren un Plan de Mejora del Desempeño (PIP).
+
+No Cumple: Rendimiento por debajo de lo aceptable; requiere acción inmediata.
+
+4. Consecuencias de la Evaluación
+Los resultados de la evaluación de Q4 son la base principal para:
+
+Ajustes salariales y bonos anuales.
+
+Promociones de cargo (ej. de Senior a Staff).
+
+Asignación a programas de liderazgo o "High Potential".

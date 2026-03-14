@@ -1,0 +1,19 @@
+TITLE: Política de Tarjetas de Crédito Corporativas
+DEPARTMENT: FINANCE
+FILENAME: fin_corporate_card_policy.txt
+CONTENT:
+La empresa proporciona tarjetas de crédito corporativas a empleados en roles específicos (Directivos, Ventas, Viajes frecuentes) para facilitar los pagos operativos.
+
+1. Elegibilidad y Solicitud
+La emisión de una tarjeta debe ser solicitada por el jefe del departamento al CFO. Se evaluará la frecuencia de viajes o el volumen de gastos gestionados. Una vez aprobada, el empleado debe firmar el "Acuerdo de Responsabilidad del Titular".
+
+2. Uso Permitido vs Prohibido
+Permitido: Vuelos, hoteles, transporte profesional, comidas con clientes, servicios de suscripción aprobados.
+
+Prohibido: Gastos personales de cualquier tipo (aunque se pretenda devolver el dinero después), multas de tráfico, membresías a gimnasios personales o compras en establecimientos no relacionados con la actividad profesional.
+
+3. Conciliación Mensual
+El titular de la tarjeta es responsable de subir todos los recibos a la plataforma de gestión de gastos antes de que termine el ciclo de facturación. Si faltan recibos de forma reiterada, la tarjeta será suspendida temporalmente. Si se identifica un gasto personal accidental, el empleado debe notificarlo a Finanzas de inmediato para realizar una deducción de su próxima nómina.
+
+4. Cancelación y Pérdida
+En caso de pérdida o robo, el empleado debe bloquear la tarjeta inmediatamente a través de la app del banco y notificar a Finanzas. Al finalizar la relación laboral, la tarjeta debe devolverse físicamente al departamento de Finanzas en su último día de trabajo.

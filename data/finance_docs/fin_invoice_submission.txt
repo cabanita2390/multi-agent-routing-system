@@ -1,0 +1,27 @@
+TITLE: Envío y Procesamiento de Facturas de Proveedores
+DEPARTMENT: FINANCE
+FILENAME: fin_invoice_submission.txt
+CONTENT:
+Para mantener buenas relaciones con nuestros socios y proveedores, es esencial que las facturas se procesen de manera eficiente y precisa.
+
+1. Requisitos Obligatorios de la Factura
+Para que una factura sea aceptada para trámite, debe contener:
+
+Nombre legal de nuestra empresa y dirección fiscal correcta.
+
+Número de identificación fiscal (VAT/CIF).
+
+Número de factura único y fecha de emisión.
+
+Desglose detallado de servicios o productos.
+
+Datos bancarios completos (IBAN/SWIFT).
+
+2. El Número de Orden de Compra (PO)
+Cualquier compra superior a 1.000€ requiere obligatoriamente un número de Orden de Compra (PO) aprobado previamente. Este número debe figurar claramente en la factura del proveedor. Las facturas que superen este importe y no tengan un PO asociado serán rechazadas automáticamente por el sistema.
+
+3. Canales de Envío
+Las facturas deben enviarse exclusivamente a la dirección de correo: accounts-payable@saascompany.com. No se aceptan facturas enviadas por Slack o a correos personales de empleados. El formato preferido es PDF.
+
+4. Ciclo de Pago
+Nuestro ciclo de pago estándar es Net 30 días a partir de la fecha de recepción de la factura aprobada. Realizamos remesas de pagos los jueves de cada semana. Si un proveedor solicita condiciones especiales (pago por adelantado o Net 15), estas deben ser negociadas y aprobadas por el CFO antes de la firma del contrato.
