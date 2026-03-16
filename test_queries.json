@@ -1,0 +1,42 @@
+[
+  {
+    "question": "¿Cómo solicito días de vacaciones?",
+    "expected_department": "HR"
+  },
+  {
+    "question": "¿Cuál es la política de trabajo remoto?",
+    "expected_department": "HR"
+  },
+  {
+    "question": "¿Cómo funciona el proceso de evaluación de desempeño?",
+    "expected_department": "HR"
+  },
+  {
+    "question": "¿Cómo configuro el VPN?",
+    "expected_department": "TECH"
+  },
+  {
+    "question": "¿Cómo reinicio mi contraseña corporativa?",
+    "expected_department": "TECH"
+  },
+  {
+    "question": "¿Cómo instalo software en mi laptop corporativa?",
+    "expected_department": "TECH"
+  },
+  {
+    "question": "¿Cómo solicito un reembolso de gastos?",
+    "expected_department": "FINANCE"
+  },
+  {
+    "question": "¿Cómo envío una factura al departamento financiero?",
+    "expected_department": "FINANCE"
+  },
+  {
+    "question": "¿Cuál es el proceso para aprobación de presupuestos?",
+    "expected_department": "FINANCE"
+  },
+  {
+    "question": "¿Qué debo hacer si mi VPN no se conecta?",
+    "expected_department": "TECH"
+  }
+]

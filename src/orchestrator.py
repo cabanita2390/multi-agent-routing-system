@@ -5,6 +5,8 @@ from src.agents.hr_agent import hr_agent
 from src.agents.tech_agent import tech_agent
 from src.agents.finance_agent import finance_agent
 
+from src.evaluation.evaluator import evaluate_response
+
 from langfuse import Langfuse
 from src.config import (
     LANGFUSE_PUBLIC_KEY,
@@ -25,45 +27,71 @@ def handle_query(question: str) -> str:
     Classifies the query, routes it, and calls the appropriate agent.
     """
 
-    # Create an observation for the entire request
-    with langfuse.start_as_current_observation(name="user_query", input=question) as trace:
+    with langfuse.start_as_current_observation(
+        name="user_query",
+        input=question
+    ) as trace:
 
-        # Step 1 — Intent classification
-        with langfuse.start_as_current_observation(name="intent_classification") as obs1:
+        # Intent classification
+        with langfuse.start_as_current_observation(
+            name="intent_classification"
+        ) as obs1:
+
             classification = classify_intent(question)
+
             obs1.update(metadata={
                 "department": classification.department,
                 "confidence": classification.confidence,
                 "reasoning": classification.reasoning
             })
 
-        # Step 2 — Routing
-        with langfuse.start_as_current_observation(name="routing_decision") as obs2:
+        # Routing decision
+        with langfuse.start_as_current_observation(
+            name="routing_decision"
+        ) as obs2:
+
             agent_name = route_query(classification)
+
             obs2.update(metadata={
                 "selected_agent": agent_name
             })
 
-        # Step 3 — Agent execution
-        with langfuse.start_as_current_observation(name=f"agent_execution_{agent_name}") as obs_agent:
+        # Agent execution
+        with langfuse.start_as_current_observation(
+            name=f"agent_execution_{agent_name}"
+        ) as obs_agent:
+
             if agent_name == "hr_agent":
                 response = hr_agent(question)
+
             elif agent_name == "tech_agent":
                 response = tech_agent(question)
+
             elif agent_name == "finance_agent":
                 response = finance_agent(question)
+
             else:
                 raise ValueError(f"Unknown agent: {agent_name}")
-            
-            obs_agent.update(output=response)
 
-        # Step 4 — Final output
-        with langfuse.start_as_current_observation(name="final_response") as obs3:
-            obs3.update(metadata={"response": response})
+            obs_agent.update(output=response)
 
         trace.update(output=response)
 
-    # Flush trace queue to ensure traces are delivered before terminating
+    # Run automatic evaluation
+    scores = evaluate_response(question, response)
+
+    print("EVALUATION →", scores)
+
+    # Store evaluation score in Langfuse
+    try:
+        langfuse.score(
+            name="rag_relevance",
+            value=scores.get("relevance", 0),
+            comment="Automatic RAG evaluation"
+        )
+    except Exception:
+        pass
+
     langfuse.flush()
 
     return response
