@@ -2,7 +2,7 @@ from pydantic import BaseModel
 from typing import Literal
 from langchain_openai import ChatOpenAI
 from langchain_core.prompts import ChatPromptTemplate
-from config import OPENAI_API_KEY
+from src.config import OPENAI_API_KEY
 
 class IntentClassification(BaseModel):
     """

@@ -1,4 +1,4 @@
-from routing.intent_classifier import IntentClassification
+from src.routing.intent_classifier import IntentClassification
 
 
 def route_query(classification: IntentClassification) -> str:

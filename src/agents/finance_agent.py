@@ -1,7 +1,12 @@
-def finance_agent(query: str) -> str:
-    """
-    Finance agent placeholder.
-    Later this will run a RAG pipeline.
-    """
+from src.rag.rag_pipeline import run_rag_pipeline
 
-    return f"[FINANCE AGENT] Received query: {query}"
+
+def finance_agent(query: str) -> str:
+
+    system_prompt = (
+        "Eres un asistente del departamento financiero de una empresa SaaS. "
+        "Debes responder únicamente usando la documentación proporcionada. "
+        "Si la información no está en el contexto, di que no puedes encontrarla."
+    )
+
+    return run_rag_pipeline(query, "FINANCE", system_prompt)

@@ -1,4 +1,4 @@
-from orchestrator import handle_query
+from src.orchestrator import handle_query
 
 
 def main():
@@ -6,14 +6,14 @@ def main():
     Entry point for the multi-agent system.
     """
 
-    print("Multi-Agent Support System")
+    print("Sistema de Soporte Multi-Agente")
     print("--------------------------")
 
-    question = input("Enter your question: ")
+    question = input("Ingresa tu pregunta: ")
 
     response = handle_query(question)
 
-    print("\nResponse:")
+    print("\nRespuesta:")
     print(response)
 
 
